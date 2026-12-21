@@ -4,6 +4,15 @@
 
 **Source visibility:** Public repository. **Product stage:** MVP/prototype; production security and release status not verified. The term “private MVP” in older project descriptions refers to a proposed product stage, **not** to this repository's visibility.
 
+## Documentation
+
+- [Documentation index](docs/DOCS_INDEX.md)
+- [Product specification](docs/PRODUCT_SPEC.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Implementation status](docs/IMPLEMENTATION_STATUS.md)
+- [Security and privacy](docs/SECURITY_AND_PRIVACY.md)
+- [Testing and release](docs/TESTING_AND_RELEASE.md)
+
 ## Project structure
 
 - `app/` — Next.js application and application-specific README
